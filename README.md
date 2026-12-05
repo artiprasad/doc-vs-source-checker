@@ -5,9 +5,11 @@ against the source code and flags what is stale or wrong.
 
 ## The problem
 
-Writers publish a user guide from an engineering document. Meanwhile,
-engineering keeps changing the source: commands are renamed, flags change, and
-a command moves from alpha to beta. The docs go out with stale information.
+Writers use artifacts such as user guides, design docs, and command docs to
+document a feature or launch. These materials can be old or hold
+stale information, because engineering keeps changing the source.
+Commands are renamed, flags change, and a command moves from alpha to
+beta. As a result, documentation can go to review with stale information.
 
 ## What this skill does
 
@@ -25,10 +27,10 @@ writer can send to engineering.
 
 ## How to use it
 
-1. Copy `SKILL.md` into the skills or instructions location your AI tool uses
-   (for example a skills folder, or as a custom instruction file).
+1. Copy `SKILL.md` into the skills or instructions location your AI tool uses.
+   For example a skills folder, or as a custom instruction file.
 2. Point the tool at your source directory and your docs directory.
-3. Ask: "Run the doc-vs-source-checker skill on these paths."
+3. Enter a prompt, "Run the doc-vs-source-checker skill on these paths."
 4. Review each finding. The skill reports only; you decide what to change.
 
 ## Try it on the example
